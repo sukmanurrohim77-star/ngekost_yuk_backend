@@ -1,0 +1,26 @@
+{
+  "name": "ngekost_yuk_backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "REST API backend for NgekostYuk",
+  "main": "src/app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sukmanurrohim77-star/ngekost_yuk_backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sukmanurrohim77-star/ngekost_yuk_backend/issues"
+  },
+  "homepage": "https://github.com/sukmanurrohim77-star/ngekost_yuk_backend#readme",
+  "engines": {
+    "node": ">=22"
+  }
+}
